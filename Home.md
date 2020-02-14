@@ -11,3 +11,4 @@ Relevant links:
 - http://ww1.microchip.com/downloads/en/devicedoc/atmel-0856-avr-instruction-set-manual.pdf
 - https://github.com/lpodkalicki/blog/blob/master/avr/asm/include/m328Pdef.inc
   - avra installs some files like this under /usr/share/avra
+- https://www.codeproject.com/Articles/712610/AVR-Assembler
