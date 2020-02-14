@@ -7,3 +7,4 @@ Relevant links:
 - https://www.instructables.com/id/Command-Line-AVR-Tutorials/
 - http://www.nongnu.org/avrdude/
 - https://www.sparkfun.com/datasheets/Components/SMD/ATMega328.pdf
+- http://ww1.microchip.com/downloads/en/devicedoc/atmel-0856-avr-instruction-set-manual.pdf
