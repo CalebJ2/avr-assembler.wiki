@@ -6,3 +6,4 @@ Relevant links:
 - https://www.microchip.com/webdoc/avrassembler/avrassembler.wb_instruction_list.html
 - https://www.instructables.com/id/Command-Line-AVR-Tutorials/
 - http://www.nongnu.org/avrdude/
+- https://www.sparkfun.com/datasheets/Components/SMD/ATMega328.pdf
