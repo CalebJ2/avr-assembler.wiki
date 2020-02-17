@@ -19,3 +19,4 @@ Tutorials:
 - http://www.avr-asm-tutorial.net/avr_en/index.html
 - https://www.instructables.com/id/Command-Line-AVR-Tutorials/
 - https://www.codeproject.com/Articles/712610/AVR-Assembler
+- http://nuft.github.io/avr/2015/08/02/avr-hex-programming.html
