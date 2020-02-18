@@ -5,6 +5,8 @@ References and manuals:
 AVR:
 - https://www.microchip.com/webdoc/avrassembler/
 - pdf version: http://ww1.microchip.com/downloads/en/devicedoc/atmel-0856-avr-instruction-set-manual.pdf
+- https://en.wikipedia.org/wiki/Atmel_AVR_instruction_set
+- https://en.wikipedia.org/wiki/Intel_HEX
 - https://www.microchip.com/webdoc/avrassembler/avrassembler.wb_instruction_list.html
 - http://ww1.microchip.com/downloads/en/devicedoc/atmel-0856-avr-instruction-set-manual.pdf
 - http://www.nongnu.org/avrdude/
