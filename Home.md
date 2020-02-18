@@ -14,9 +14,10 @@ atmega328p:
 - https://github.com/lpodkalicki/blog/blob/master/avr/asm/include/m328Pdef.inc
   - avra installs some files like this under /usr/share/avra
 
-Coding help:
+Coding references:
 - https://regex101.com
 - https://docs.python.org/2/
+- https://pythonhosted.org/bitstring/
 
 Tutorials:
 
