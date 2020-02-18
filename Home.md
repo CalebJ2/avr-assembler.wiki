@@ -15,6 +15,7 @@ atmega328p:
 - https://www.sparkfun.com/datasheets/Components/SMD/ATMega328.pdf
 - https://github.com/lpodkalicki/blog/blob/master/avr/asm/include/m328Pdef.inc
   - avra installs some files like this under /usr/share/avra
+- https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/all
 
 Coding references:
 - https://regex101.com
