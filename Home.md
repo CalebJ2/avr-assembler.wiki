@@ -10,6 +10,7 @@ AVR:
 - https://www.microchip.com/webdoc/avrassembler/avrassembler.wb_instruction_list.html
 - http://ww1.microchip.com/downloads/en/devicedoc/atmel-0856-avr-instruction-set-manual.pdf
 - http://www.nongnu.org/avrdude/
+- http://winavr.sourceforge.net/download.html
 
 atmega328p:
 - https://www.sparkfun.com/datasheets/Components/SMD/ATMega328.pdf
